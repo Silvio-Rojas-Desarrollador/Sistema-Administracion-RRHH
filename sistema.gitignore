@@ -1,0 +1,24 @@
+# Java Compiled Class Files
+bin/
+*.class
+
+# SQLite Database and temporary files
+datos.db
+datos.db-journal
+datos.db-shm
+datos.db-wal
+
+# User Storage (Legajos Digitales)
+# Ignoramos el contenido para no saturar el repositorio con archivos pesados
+storage/documentos/
+
+# IDE Specific files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System files
+Thumbs.db
+.DS_Store
